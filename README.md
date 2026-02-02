@@ -1,2 +1,9 @@
-# -Windows-Registry-Remover
-A CircuitPython-based HID payload for LilyGo T-Dongle S3 that automates privilege escalation and system-level command execution via PowerShell for VM environment testing.
+🚀 Quick Setup
+
+1-Flash: Install CircuitPython 9.x on your T-Dongle S3.
+
+2-Library: Copy the adafruit_hid folder into the lib/ directory.
+
+3-Deploy: Copy code.py to the root directory.
+
+4-Run: Plug into target VM (Set VM layout to EN-US).
